@@ -1,0 +1,10 @@
+{
+  "VAULTBOYSTS2-VAULT_BOY_STRIKE.description": "造成{Damage:diff()}伤害。",
+  "VAULTBOYSTS2-VAULT_BOY_STRIKE.title": "打击",
+  "VAULTBOYSTS2-VAULT_BOY_DEFEND.description": "获得{Block:diff()}[gold]格挡[/gold]。",
+  "VAULTBOYSTS2-VAULT_BOY_DEFEND.title": "防御",
+  "VAULTBOYSTS2-VAULT_BOY_AIM.description": "获得{VigorPower:diff()}[gold]活力[/gold]。",
+  "VAULTBOYSTS2-VAULT_BOY_AIM.title": "瞄准",
+  "VAULTBOYSTS2-VAULT_BOY_STIMPAK.description": "回复{Heal:diff()}生命值。",
+  "VAULTBOYSTS2-VAULT_BOY_STIMPAK.title": "治疗针"
+}

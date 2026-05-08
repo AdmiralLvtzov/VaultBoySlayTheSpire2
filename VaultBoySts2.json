@@ -1,0 +1,16 @@
+{
+  "id": "VaultBoySts2",
+  "name": "Vault Boy in Slay the Spire 2",
+  "author": "Publius Cornelius Scipio",
+  "description": "The mod introduces Vault Boy, the iconic character from the Fallout series, as a playable character in Slay the Spire 2, along with cards and mechanics based on the Fallout setting.",
+  "version": "0.0.2",
+  "has_pck": true,
+  "has_dll": true,
+  "dependencies": [
+    {
+      "id": "BaseLib",
+      "min_version": "3.1.2"
+    }
+  ],
+  "affects_gameplay": true
+}

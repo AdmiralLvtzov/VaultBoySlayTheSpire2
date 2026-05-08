@@ -1,0 +1,10 @@
+{
+  "VAULTBOYSTS2-VAULT_BOY_STRIKE.description": "Deal {Damage:diff()} damage.",
+  "VAULTBOYSTS2-VAULT_BOY_STRIKE.title": "Strike",
+  "VAULTBOYSTS2-VAULT_BOY_DEFEND.description": "Gain {Block:diff()} [gold]Block[/gold].",
+  "VAULTBOYSTS2-VAULT_BOY_DEFEND.title": "Defend",
+  "VAULTBOYSTS2-VAULT_BOY_AIM.description": "Gain {VigorPower:diff()} [gold]Vigor[/gold].",
+  "VAULTBOYSTS2-VAULT_BOY_AIM.title": "Aim",
+  "VAULTBOYSTS2-VAULT_BOY_STIMPAK.description": "Heal {Heal:diff()} HP.",
+  "VAULTBOYSTS2-VAULT_BOY_STIMPAK.title": "Stimpak"
+}
